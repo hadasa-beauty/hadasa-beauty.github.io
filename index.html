@@ -2,17 +2,14 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="generator" content="gallery 2026-10-28">
+<meta name="generator" content="gallery 2026-11-16">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!--og-->
-<title>הדסה איפור ותסרוקות ערב | תסרוקות ערב ואיפור לנשים ולנערות</title>
-<link rel="canonical" href="https://hadasa-beauty.github.io/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"הדסה איפור ותסרוקות ערב","description":"תסרוקות ערב ואיפור לנשים ולנערות. גלריית עבודות ובדיקת תאריך פנוי בוואטסאפ.","url":"https://hadasa-beauty.github.io/","telephone":"+972-508645198","logo":"https://hadasa-beauty.github.io/images/logo-fi6g4s4ylj.png","image":["https://hadasa-beauty.github.io/images/8i6n3a2dhh.jpg","https://hadasa-beauty.github.io/images/16pqtrjrfs.jpg","https://hadasa-beauty.github.io/images/28bjldi5oa.jpg","https://hadasa-beauty.github.io/images/5vly0oi5oa.jpg","https://hadasa-beauty.github.io/images/hfwtkqs0fs.jpg"],"sameAs":["https://www.instagram.com/hadasa_lan?stkn=YTVoZmFnOGhsZTR6"]}</script>
-<meta name="description" content="תסרוקות ערב ואיפור לנשים ולנערות. גלריית עבודות ובדיקת תאריך פנוי בוואטסאפ.">
+<title>הדסה איפור ותסרוקות ערב</title>
+<meta name="description" content="תסרוקות ערב ואיפור לנשים ולנערות">
 <meta property="og:title" content="הדסה איפור ותסרוקות ערב">
 <meta property="og:description" content="תסרוקות ערב ואיפור לנשים ולנערות">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://hadasa-beauty.github.io/images/hfwtkqs0fs-t.jpg">
 <!--/og-->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%84%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -673,6 +670,7 @@ html.scrolled[data-skin="night"] .home-badge{opacity:1;pointer-events:auto;trans
 [data-skin="motion"] .am-photo img{border-radius:28px;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
 [data-skin="motion"] .about-me:hover .am-photo img{transform:scale(1.04)}
 @media (prefers-reduced-motion:reduce){[data-skin="motion"] .about-me:hover .am-photo img{transform:none}}
+.am-photo{max-width:100%;box-sizing:border-box}
 
 /* ===== shared section heading ===== */
 .sec-h{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.05;letter-spacing:-.015em;margin:0 0 20px}
@@ -888,18 +886,109 @@ html.a11y-contrast .wa,html.a11y-contrast .wa-float{background:#25D366!important
 }
 
 .lbl-s{display:none}@media (max-width:899px){.lbl-l{display:none}.lbl-s{display:inline}}
+/* ===== "atelier" design set (emil-design-eng + design-taste-frontend) ===== */
+:root{--at-ease:cubic-bezier(0.23,1,0.32,1);--at-enter:cubic-bezier(.22,1,.36,1);--at-io:cubic-bezier(0.77,0,0.175,1)}
+.mini-atelier{background:#F6F1EB}
+.mini-atelier i{right:8px;top:14px;width:40px;height:8px;background:#211815}
+.mini-atelier b{right:8px;top:28px;width:26px;height:5px;background:#8E4A30}
+.mini-atelier u{top:10px;left:8px;width:36px;height:58px;background:linear-gradient(160deg,#d9b9a6,#a87a62);box-shadow:none}
+.mini-atelier u:nth-of-type(2),.mini-atelier u:nth-of-type(3){display:none}
+/* hero: one screen, copy + photo stage on the same edges */
+.hero-atelier{display:grid;gap:22px;align-items:center;min-height:calc(100svh - 24px);padding:88px 0 28px;grid-template-areas:"copy" "stage"}
+@media (min-width:900px){.hero-atelier{grid-template-columns:1.05fr .95fr;grid-template-areas:"copy stage";gap:56px;padding:40px 0}}
+.at-copy{grid-area:copy;max-width:34rem}
+.at-kicker{margin:0 0 14px;color:var(--accent);font-weight:600;font-size:.875rem;letter-spacing:.14em}
+.at-title{font-family:var(--display);font-weight:300;font-size:clamp(2.6rem,7.4vw,5.6rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 14px;color:var(--ink)}
+.at-line{display:block;overflow:hidden;padding-bottom:.06em}
+.at-line>span{display:inline-block}
+.at-fact{margin:0 0 16px;font-weight:600;color:var(--ink);font-size:.9375rem;display:inline-flex;align-items:center;gap:10px}
+.at-fact::before{content:"";width:28px;height:1px;background:var(--accent)}
+.hero-atelier .about{color:var(--muted);margin:0 0 22px;max-width:30rem}
+.hero-atelier .ctas{gap:10px}
+.hero-atelier .cta{border-radius:4px;padding:14px 22px}
+.hero-atelier .cta:not(.ghost):not(.wa){background:var(--ink);color:var(--bg)}
+.hero-atelier .cta.ghost{border-radius:4px;box-shadow:inset 0 0 0 1px var(--ink);color:var(--ink);background:transparent}
+.at-stage{grid-area:stage;position:relative;justify-self:center;width:100%;max-width:480px}
+.at-frames{position:relative;aspect-ratio:4/5;max-height:72svh;width:100%;margin-inline:auto;overflow:hidden;background:var(--blush);border-radius:4px}
+@media (max-width:899px){.at-frames{aspect-ratio:auto;height:min(52svh,125vw)}
+.hero-atelier{grid-template-areas:none;grid-template-columns:minmax(0,1fr);gap:0;padding-top:76px;min-height:0}
+.at-copy{display:contents}
+.at-kicker{order:1;margin-bottom:8px}.at-title{order:2;margin-bottom:16px}.at-stage{grid-area:auto;order:3;margin-bottom:18px;max-width:none}.at-fact{order:4}.hero-atelier .ctas{order:5}.hero-atelier .about{order:6;margin:18px 0 0}
+.hero-atelier .ctas{display:grid;grid-template-columns:1fr 1fr}.hero-atelier .ctas>*:first-child{grid-column:1/-1}.hero-atelier .cta{justify-content:center;text-align:center}}
+.at-frame{position:absolute;inset:0;border:0;padding:0;background:none;width:100%;opacity:0;transform:scale(1.03);filter:blur(4px);transition:opacity 700ms var(--at-ease),transform 900ms var(--at-ease),filter 700ms var(--at-ease);pointer-events:none}
+.at-frame.on{opacity:1;transform:none;filter:none;pointer-events:auto}
+.at-frame img{width:100%;height:100%;object-fit:cover;display:block}
+.at-ctrl{display:flex;align-items:center;gap:10px;margin-top:12px}
+.at-bars{flex:1;display:flex;gap:4px}
+.at-bars i{flex:1;height:2px;background:var(--line);overflow:hidden}
+.at-bars b{display:block;height:100%;background:var(--ink);transform-origin:right;transform:scaleX(0)}
+.at-bars i.done b{transform:scaleX(1)}
+.at-bars i.on b{animation:atbar 5s linear forwards}
+@keyframes atbar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+html.at-paused .at-bars i.on b,html.mv-hidden .at-bars i.on b{animation-play-state:paused}
+.at-count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:.875rem;white-space:nowrap}
+.at-count b{color:var(--ink)}
+.at-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:1rem;display:grid;place-items:center;transition:transform 160ms var(--at-ease),border-color 150ms ease}
+.at-btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.at-btn:hover{border-color:var(--ink)}.at-stage:hover .at-bars i.on b{animation-play-state:paused}}
+/* hero entrance, once: lines rise from their own mask, the stage opens from the bottom */
+html.at-enter .at-line>span{animation:atLine 900ms var(--at-enter) both;animation-delay:calc(var(--i) * 80ms + 60ms)}
+html.at-enter .at-kicker,html.at-enter .at-fact,html.at-enter .hero-atelier .about,html.at-enter .hero-atelier .ctas{animation:atUp 700ms var(--at-ease) both}
+html.at-enter .at-kicker{animation-delay:0ms}html.at-enter .at-fact{animation-delay:240ms}html.at-enter .hero-atelier .about{animation-delay:300ms}html.at-enter .hero-atelier .ctas{animation-delay:360ms}
+html.at-enter .at-frames{animation:atOpen 1100ms var(--at-io) both;animation-delay:120ms}
+@keyframes atLine{from{transform:translateY(105%)}to{transform:none}}
+@keyframes atUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes atOpen{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+/* the moment: style chapters, one pinned screen while the page scrolls natively */
+.at-ch{position:relative;margin:24px 0 40px;border-top:1px solid var(--line)}
+.at-ch-pin{display:grid;gap:22px;padding:36px 0}
+html.at-live .at-ch-pin{position:sticky;top:0;min-height:100svh;align-content:center}
+@media (min-width:900px){.at-ch-pin{grid-template-columns:1fr 1fr;gap:56px;align-items:center}}
+.at-ch-list{list-style:none;margin:0;padding:0;counter-reset:none}
+.at-ch-item{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:baseline;width:100%;text-align:right;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 0;color:var(--muted);transition:color 200ms ease}
+.at-ch-no{font-variant-numeric:tabular-nums;font-size:.8125rem;color:var(--muted)}
+.at-ch-name{font-family:var(--display);font-weight:300;font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.15;color:inherit;transition:transform 300ms var(--at-ease)}
+.at-ch-n{font-size:.8125rem;color:var(--muted);white-space:nowrap}
+.at-ch-item.on{color:var(--ink)}
+.at-ch-item.on .at-ch-name{transform:translateX(-6px)}
+.at-ch-item.on .at-ch-no{color:var(--accent)}
+@media (hover:hover) and (pointer:fine){.at-ch-item:hover{color:var(--ink)}}
+.at-ch-media{position:relative;aspect-ratio:4/5;max-height:70svh;width:100%;max-width:440px;justify-self:center;overflow:hidden;background:var(--blush);border-radius:4px}
+@media (max-width:899px){.at-ch-pin{grid-template-areas:"media" "text"}.at-ch-media{grid-area:media;aspect-ratio:auto;height:42svh;max-width:none}.at-ch-text{grid-area:text}.at-ch-name{font-size:1.375rem}}
+.at-ch-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);filter:blur(4px);transition:opacity 600ms var(--at-ease),transform 800ms var(--at-ease),filter 600ms var(--at-ease)}
+.at-ch-img.on{opacity:1;transform:none;filter:none}
+/* without motion: chapters become a plain list with every photo shown */
+html:not(.at-live) .at-ch-media{display:none}
+/* gallery: photographs only, square corners, quiet hover */
+[data-skin="atelier"] .grid{columns:auto;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media (min-width:700px){[data-skin="atelier"] .grid{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media (min-width:1050px){[data-skin="atelier"] .grid{grid-template-columns:repeat(4,1fr)}}
+[data-skin="atelier"] .grid .empty-state{grid-column:1/-1}
+[data-skin="atelier"] .card{margin:0;transition:transform 150ms var(--at-ease)}
+[data-skin="atelier"] .card .ph{border-radius:4px;aspect-ratio:4/5}
+[data-skin="atelier"] .card img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--at-ease)}
+[data-skin="atelier"] .card .cap{display:none}
+[data-skin="atelier"] .card .multi,[data-skin="atelier"] .ba-badge{border-radius:2px}
+@media (hover:hover) and (pointer:fine){[data-skin="atelier"] .card:hover{transform:translateY(-2px)}[data-skin="atelier"] .card:hover img{transform:scale(1.03);transition-duration:600ms}}
+[data-skin="atelier"] .chip{border-radius:2px}
+[data-skin="atelier"] .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+[data-skin="atelier"] .search input{border-radius:4px}
+[data-skin="atelier"] .sec-h,[data-skin="atelier"] .am-copy h2{font-weight:300;letter-spacing:-.015em}
+[data-skin="atelier"] .am-photo,[data-skin="atelier"] .am-photo img{border-radius:4px}
+[data-skin="atelier"] .am-photo{border:0;padding:0}
+[data-skin="atelier"] .pkg,[data-skin="atelier"] .book-card,[data-skin="atelier"] .q-card{border-radius:6px}
+[data-skin="atelier"] .cta:not(.wa):not(.ghost){background:var(--ink);color:var(--bg);border-radius:4px}
+[data-skin="atelier"] .cta.wa{border-radius:4px}
+/* reduced motion: everything rests and stays visible */
+@media (prefers-reduced-motion:reduce){.at-frame,.at-ch-img{transition:opacity 200ms ease!important;transform:none!important;filter:none!important}}
+html.a11y-still .at-frame,html.a11y-still .at-ch-img{transition:opacity 200ms ease!important;transform:none!important;filter:none!important}
 </style>
 </head>
 <body>
-<div id="root"><!--static--><div class="seo-static"><h1>הדסה איפור ותסרוקות ערב</h1><p>תסרוקות ערב ואיפור לנשים ולנערות</p><ul><li><a href="c/cf24gksl12r.html">חצי אסוף</a></li><li><a href="c/cxowxu4l9jj.html">מוברשים</a></li><li><a href="c/cy65wsnldgu.html">קוקו גבוה</a></li><li><a href="c/comuiuclmp0.html">תלתלים פזורים</a></li><li><a href="c/cc3d451lqd1.html">צמת גומיות פתוחה</a></li><li><a href="c/chqg48amku0.html">אסוף גבוה</a></li><li><a href="c/cdlbrjzn5ow.html">איפור נערות</a></li></ul><h2>נעים להכיר</h2><p>ברוכות הבאות! 
-שמי הדסה.
-אני מאמינה שאיפור ותסרוקת מושלמים הם כאלה שלא משנים אותך, אלא מדגישים בדיוק מי שאת. הדבר שהכי משמח אותי זה הרגע שבו את מביטה במראה, מחייכת – ופשוט מרגישה הכי את, בגרסה הזוהרת והנינוחה שלך.
-ביום של אירוע האווירה חשובה לא פחות מהתוצאה, ולכן חשוב לי להביא איתי לחדר ההתארגנות רוגע, שמחה והקשבה מלאה. יש לי חיבור מיוחד וגישה עוטפת לנערות וילדות, ומבחינתי כל אחת – מהכלה ואם השמחה ועד האחות הקטנה – ראויה להרגיש מיוחדת, בטוחה, ושקיבלה את הכי טוב שיש.
-אני כאן כדי לדייק את המראה שתמיד חלמת עליו, עם עמידות שמחזיקה מעמד עד סוף הריקודים, ובעיקר עם חיוך שילווה אותך לאורך כל הדרך.
-נתראה בשמחות!!</p></div><!--/static--></div>
+<div id="root"><!--static--><!--/static--></div>
 <script>(function(){
 'use strict';
-var APP_VERSION = '2026-10-28';
+var APP_VERSION = '2026-11-16';
 var CFG_KEY = 'gallery-gh-v1', AI_KEY = 'gallery-ai-v1', AUTO = '__auto';
 var TYPE_LABEL = {hair:'תסרוקת', makeup:'איפור', both:'תסרוקת ואיפור'};
 
@@ -936,6 +1025,8 @@ var PRESETS = {
           dark:{bg:'#121212',surface:'#1E1B1C',ink:'#F2EEEC',muted:'#ABA4A6',accent:'#E0A588',blush:'#2A2422',gold:'#C08A6E',line:'#2E2A2B'}},
   motion:{name:'פוקסיה וקרם', light:{bg:'#FBF7F4',surface:'#FFFFFF',ink:'#1E1418',muted:'#6B5A60',accent:'#B8175A',blush:'#F8E1E8',gold:'#E8A87C',line:'#EEE3E6'},
           dark:{bg:'#120C0F',surface:'#1C1418',ink:'#F7EEF1',muted:'#B8A6AD',accent:'#FF7AAE',blush:'#2C1A22',gold:'#E8A87C',line:'#33232A'}},
+  atelier:{name:'שנהב ורוז גולד', light:{bg:'#F6F1EB',surface:'#FFFFFF',ink:'#211815',muted:'#5B4E48',accent:'#8E4A30',blush:'#ECE0D6',gold:'#B07A5B',line:'#E2D5CA'},
+          dark:{bg:'#141010',surface:'#1E1917',ink:'#F4ECE6',muted:'#B9AAA1',accent:'#E2A58A',blush:'#2A221F',gold:'#C8936F',line:'#332A26'}},
   flow:{name:'לילה וורוד ניאון', light:{bg:'#0E0A0D',surface:'#1A1418',ink:'#F7EFF2',muted:'#BDAEB5',accent:'#FF9EC6',blush:'#2A1E25',gold:'#F2C6A0',line:'#33262E'},
           dark:{bg:'#0E0A0D',surface:'#1A1418',ink:'#F7EFF2',muted:'#BDAEB5',accent:'#FF9EC6',blush:'#2A1E25',gold:'#F2C6A0',line:'#33262E'}},
   mono:{name:'שחור-לבן', light:{bg:'#FAFAFA',surface:'#FFFFFF',ink:'#141414',muted:'#5A5A5A',accent:'#141414',blush:'#ECECEC',gold:'#9A9A9A',line:'#E2E2E2'},
@@ -951,6 +1042,7 @@ var SKINS = {
   night:{name:'זוהר לילה', desc:'רקע כהה, לוגו זוהר וגלריית מסלול בזהב רוז', preset:'night', display:'Bellefair', body:'Heebo'},
   pastel:{name:'פסטל חגיגי', desc:'תמונות פולרויד, צבעי פסטל ואווירה שמחה', preset:'pastel', display:'Secular One', body:'Varela Round'},
   mosaic:{name:'קיר השראה', desc:'קיר תמונות צפוף בסגנון אינסטגרם', preset:'champagne', display:'Frank Ruhl Libre', body:'Rubik'},
+  atelier:{name:'אטלייה', desc:'נקי ויוקרתי: מצגת תמונות מתחלפת בראש העמוד, פרקי סגנונות שמתחלפים בגלילה, ותמונות בלי כיתובים', preset:'atelier', display:'Frank Ruhl Libre', body:'Heebo'},
   flow:{name:'זרימה', desc:'הדור החדש של תנועה: כותרת שנבנית אות אחר אות, גלילה שמזיזה את העבודות לרוחב, ומעבר חלק מהתמונה לעבודה', preset:'flow', display:'Karantina', body:'Heebo'},
   motion:{name:'תנועה', desc:'מצגת תמונות מתחלפת עם זום עדין, פס עבודות זז ועבודות שנכנסות בגלילה', preset:'motion', display:'Suez One', body:'Rubik'},
   catalog:{name:'קטלוג', desc:'כמו הקטלוג בוואטסאפ העסקי: תמונת שער, קטגוריות ברשימה ושאלה על כל עבודה', preset:'catalog', display:'Frank Ruhl Libre', body:'Heebo'}
@@ -1358,6 +1450,31 @@ function heroHTML(skin, s, vis, wa){
     return '<header class="hero hero-pastel"><div class="pa-copy">' + logo('hero-logo') + title.replace('</h1>', '<span class="spark" aria-hidden="true"> ✦</span></h1>') + tag + about + ctas + '</div>' +
       '<div class="pa-collage">' + [0,1,2].map(function(i){ return shot(pick[i], 'polaroid p'+i); }).join('') + '</div></header>';
   }
+  if (skin === 'atelier'){
+    var sl = pick.slice(0, 6); AT.n = sl.length; if (AT.idx >= AT.n) AT.idx = 0;
+    var words = String(s.name || '').split(/\s+/).filter(Boolean), half = Math.ceil(words.length / 2);
+    var lines = words.length > 2 ? [words.slice(0, half).join(' '), words.slice(half).join(' ')] : [words.join(' ')];
+    var cats = draft.categories.filter(function(c){ return vis.some(function(w){ return w.cat === c.id; }); });
+    var fact = vis.length + ' עבודות' + (cats.length ? ' · ' + cats.length + ' סגנונות' : '');
+    var stage = sl.length ? sl.map(function(w, i){
+        return '<button class="at-frame'+(i===AT.idx?' on':'')+'" data-open="'+w.id+'" aria-label="'+esc(altText(w))+'"'+(i===AT.idx?'':' tabindex="-1" aria-hidden="true"')+'><img src="'+esc(src(w.images[0].full))+'" alt="" '+(i?'loading="lazy" ':'')+'decoding="async"></button>'; }).join('')
+      : '<div class="at-frame on at-empty"></div>';
+    var ctrl = sl.length > 1 ? '<div class="at-ctrl"><div class="at-bars" aria-hidden="true">' + sl.map(function(_, i){ return '<i class="'+(i<AT.idx?'done':i===AT.idx?'on':'')+'"><b></b></i>'; }).join('') + '</div>' +
+      '<span class="at-count" aria-hidden="true"><b>'+(AT.idx+1<10?'0':'')+(AT.idx+1)+'</b> / '+(sl.length<10?'0':'')+sl.length+'</span>' +
+      '<button class="at-btn" data-act="at-prev" aria-label="התמונה הקודמת">›</button><button class="at-btn" data-act="at-toggle" aria-label="'+(AT.paused?'הפעלת המצגת':'עצירת המצגת')+'">'+(AT.paused?'▶':'❚❚')+'</button><button class="at-btn" data-act="at-next" aria-label="התמונה הבאה">‹</button></div>' : '';
+    var hero = '<header class="hero hero-atelier"><div class="at-copy">' +
+        (s.tagline ? '<p class="at-kicker">'+esc(s.tagline)+'</p>' : '') +
+        '<h1 class="at-title">' + lines.map(function(l, i){ return '<span class="at-line"><span style="--i:'+i+'">'+esc(l)+'</span></span>'; }).join(' ') + '</h1>' +
+        '<p class="at-fact">'+esc(fact)+'</p>' + about + ctas + '</div>' +
+      '<div class="at-stage" role="region" aria-roledescription="מצגת" aria-label="עבודות נבחרות"><div class="at-frames">' + stage + '</div>' + ctrl +
+        '<p class="sr" aria-live="'+(AT.paused?'polite':'off')+'" id="at-live"></p></div></header>';
+    var ch = cats.slice(0, 6).map(function(c){ var ws = vis.filter(function(w){ return w.cat === c.id; }); return {c:c, w:ws[0], n:ws.length}; });
+    var chapters = ch.length > 1 ? '<section class="at-ch" id="styles" aria-labelledby="at-ch-h"><div class="at-ch-pin"><div class="at-ch-text">' +
+        '<p class="am-kicker">סגנונות</p><h2 id="at-ch-h" class="sec-h">מה אפשר לעשות לך</h2><ol class="at-ch-list">' +
+        ch.map(function(x, i){ return '<li><button class="at-ch-item'+(i===0?' on':'')+'" data-act="at-cat" data-k="'+x.c.id+'" data-i="'+i+'"><span class="at-ch-no">'+(i+1<10?'0':'')+(i+1)+'</span><span class="at-ch-name">'+esc(x.c.name)+'</span><span class="at-ch-n">'+plural(x.n)+'</span></button></li>'; }).join('') + '</ol></div>' +
+        '<div class="at-ch-media" aria-hidden="true">' + ch.map(function(x, i){ return '<img class="at-ch-img'+(i===0?' on':'')+'" src="'+esc(src(x.w.images[0].thumb))+'" alt="" loading="lazy" decoding="async">'; }).join('') + '</div></div></section>' : '';
+    return hero + chapters;
+  }
   if (skin === 'flow'){
     var fan = pick.slice(0, 3), strip = pick.slice(0, 10);
     var words = String(s.name || '').split(/\s+/).filter(Boolean), ci = 0;
@@ -1554,6 +1671,7 @@ function render(){
   document.documentElement.classList.remove('mv-paused');
   if (draft.theme.skin === 'motion') initMotion();
   initFlow();
+  initAtelier();
 }
 function renderGrid(){
   var list = filtered(), vis = visibleWorks(), grid = document.getElementById('grid'), count = document.getElementById('count');
@@ -1670,6 +1788,59 @@ function flowFrame(){
   var pr = document.documentElement.scrollHeight - vh; document.documentElement.style.setProperty('--fl-prog', pr > 0 ? (y / pr).toFixed(4) : 0);
   if (FL.cursor){ FL.cx += (FL.mx - FL.cx) * .22; FL.cy += (FL.my - FL.cy) * .22; FL.cursor.style.transform = 'translate3d(' + FL.cx.toFixed(1) + 'px,' + FL.cy.toFixed(1) + 'px,0)'; if (Math.abs(FL.mx - FL.cx) > .5 || Math.abs(FL.my - FL.cy) > .5) more = true; }
   if (more) flowTick();
+}
+/* ---------- "atelier" design set ---------- */
+var AT = {idx:0, n:0, paused:false, entered:false, chIdx:0, raf:0, bound:false};
+function atOn(){ return draft.theme.skin === 'atelier'; }
+function initAtelier(){
+  var html = document.documentElement, on = atOn();
+  html.classList.toggle('at-live', on && motionAllowed());
+  if (!on) return;
+  if (!motionAllowed()) AT.paused = true;
+  html.classList.toggle('at-paused', AT.paused);
+  if (!AT.entered && motionAllowed()){ AT.entered = true; html.classList.add('at-enter'); setTimeout(function(){ html.classList.remove('at-enter'); }, 1600); }
+  var st = document.querySelector('.at-stage');
+  if (st){
+    st.addEventListener('animationend', function(e){ if (e.animationName === 'atbar' && e.target.parentNode && e.target.parentNode.classList.contains('on')) atGo(AT.idx + 1); });
+    var x0 = null;
+    st.addEventListener('touchstart', function(e){ x0 = e.touches[0].clientX; }, {passive:true});
+    st.addEventListener('touchend', function(e){ if (x0 == null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 45) atGo(AT.idx + (dx > 0 ? 1 : -1), true); });
+  }
+  if (!AT.bound){ AT.bound = true; window.addEventListener('scroll', function(){ if (atOn() && !AT.raf) AT.raf = requestAnimationFrame(atChFrame); }, {passive:true}); window.addEventListener('resize', atChLayout); }
+  atChLayout(); atChFrame();
+}
+function atGo(i, user){
+  var st = document.querySelector('.at-stage'); if (!st || AT.n < 2) return;
+  AT.idx = (i + AT.n) % AT.n;
+  st.querySelectorAll('.at-frame').forEach(function(f, k){ var on = k === AT.idx; f.classList.toggle('on', on);
+    if (on){ f.removeAttribute('aria-hidden'); f.removeAttribute('tabindex'); } else { f.setAttribute('aria-hidden', 'true'); f.setAttribute('tabindex', '-1'); } });
+  st.querySelectorAll('.at-bars i').forEach(function(b, k){ b.className = k < AT.idx ? 'done' : ''; if (k === AT.idx){ void b.offsetWidth; b.className = 'on'; } });
+  var c = st.querySelector('.at-count b'); if (c) c.textContent = (AT.idx + 1 < 10 ? '0' : '') + (AT.idx + 1);
+  if (user){ var live = document.getElementById('at-live'), f = st.querySelectorAll('.at-frame')[AT.idx]; if (live && f) live.textContent = 'עבודה ' + (AT.idx + 1) + ' מתוך ' + AT.n + ': ' + f.getAttribute('aria-label'); }
+}
+function atToggle(){
+  AT.paused = !AT.paused;
+  if (!AT.paused && !motionAllowed()){ AT.paused = true; toast('המצגת כבויה כי הוגדרה „עצירת אנימציות”. אפשר לעבור בין התמונות בחצים.'); }
+  document.documentElement.classList.toggle('at-paused', AT.paused);
+  var b = document.querySelector('[data-act="at-toggle"]'); if (b){ b.textContent = AT.paused ? '▶' : '❚❚'; b.setAttribute('aria-label', AT.paused ? 'הפעלת המצגת' : 'עצירת המצגת'); }
+  var live = document.getElementById('at-live'); if (live) live.setAttribute('aria-live', AT.paused ? 'polite' : 'off');
+}
+function atChLayout(){
+  var sec = document.querySelector('.at-ch'); if (!sec) return;
+  var n = sec.querySelectorAll('.at-ch-item').length;
+  sec.style.height = document.documentElement.classList.contains('at-live') ? (100 + (n - 1) * 45) + 'svh' : '';
+}
+function atChFrame(){
+  AT.raf = 0;
+  var sec = document.querySelector('.at-ch'); if (!sec || !document.documentElement.classList.contains('at-live')) return;
+  var items = sec.querySelectorAll('.at-ch-item'), n = items.length, r = sec.getBoundingClientRect(), span = Math.max(1, r.height - window.innerHeight);
+  var p = Math.min(.999, Math.max(0, -r.top / span)), i = Math.min(n - 1, Math.floor(p * n));
+  if (i !== AT.chIdx) atChSet(i);
+}
+function atChSet(i){
+  AT.chIdx = i; var sec = document.querySelector('.at-ch'); if (!sec) return;
+  sec.querySelectorAll('.at-ch-item').forEach(function(b, k){ b.classList.toggle('on', k === i); });
+  sec.querySelectorAll('.at-ch-img').forEach(function(m, k){ m.classList.toggle('on', k === i); });
 }
 function vtOK(){ return draft.theme.skin === 'flow' && motionAllowed() && typeof document.startViewTransition === 'function'; }
 function scrollWorks(){ var g = document.getElementById('works'); if (g && g.getBoundingClientRect().top < 0) g.scrollIntoView(); }
@@ -2575,7 +2746,7 @@ document.addEventListener('click', function(e){
     else track('wa-general', 'וואטסאפ כללי');
   }
   var t = e.target.closest('[data-open],[data-cat],[data-type],[data-tag],[data-act],[data-tab],[data-a11y]'); if (!t) return;
-  if (t.dataset.a11y){ a11y[t.dataset.a11y] = !a11y[t.dataset.a11y]; applyA11y(); refreshA11y(); if (t.dataset.a11y === 'still' && (draft.theme.skin === 'motion' || draft.theme.skin === 'flow')){ motion.paused = !!a11y.still; render(); } return; }
+  if (t.dataset.a11y){ a11y[t.dataset.a11y] = !a11y[t.dataset.a11y]; applyA11y(); refreshA11y(); if (t.dataset.a11y === 'still' && /^(motion|flow|atelier)$/.test(draft.theme.skin)){ AT.paused = !!a11y.still;  motion.paused = !!a11y.still; render(); } return; }
   if (a11yOpen && !t.closest('#a11y-panel') && t.dataset.act !== 'a11y-open') closeA11y();
   if (t.dataset.open){ openLB(t.dataset.open, t); return; }
   if (t.dataset.cat){ ui.cat = t.dataset.cat; document.querySelectorAll('[data-cat]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.cat === ui.cat); }); renderGrid(); return; }
@@ -2608,6 +2779,10 @@ document.addEventListener('click', function(e){
       toast(needPages ? 'השינויים בוטלו. נשאר רק עדכון חד-פעמי של מספרי העבודות, שדורש פרסום אחד.' : 'השינויים בוטלו. הגלריה חזרה למה שמפורסם באתר.', 6000); break;
     case 'share-work': shareWork(); break;
     case 'ba-toggle': lb.ba = !lb.ba; renderLB(); if (lb.ba) track('ba-' + curWork().no, 'לפני ואחרי ' + workTitle(curWork())); break;
+    case 'at-next': atGo(AT.idx + 1, true); break;
+    case 'at-prev': atGo(AT.idx - 1, true); break;
+    case 'at-toggle': atToggle(); break;
+    case 'at-cat': ui.cat = t.dataset.k; ui.all = false; ui.q = ''; renderGrid(); document.querySelectorAll('[data-cat]').forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.cat === ui.cat); }); var wk = document.getElementById('works'); if (wk) wk.scrollIntoView({behavior: motionAllowed() ? 'smooth' : 'auto'}); break;
     case 'go-book': e.preventDefault(); goBook(); break;
     case 'book-look':
       var lw = curWork(); if (lw){ ui.bookNote = 'לוק כמו ' + (lw.no ? 'עבודה מס׳ ' + lw.no : '') + (lw.title ? ' (' + lw.title + ')' : ''); track('booklook-' + lw.no, 'תיאום מועד ללוק ' + workTitle(lw)); }
